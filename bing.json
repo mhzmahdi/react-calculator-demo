@@ -1,6 +1,13 @@
 {
- "updated": "2026-11-28T13:47:41.936Z",
+ "updated": "2026-11-29T10:55:49.075Z",
  "images": [
+  {
+   "date": "2026-11-29",
+   "title": "Skimming the sea",
+   "copyright": "Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)",
+   "urlbase": "/th?id=OHR.SommaroyBridge_EN-US6643887924",
+   "link": "https://www.bing.com/search?q=Sommar%C3%B8y+Norway&form=hpcapt&filters=HpDate%3a%2220261129_0800%22"
+  },
   {
    "date": "2026-11-28",
    "title": "Bridges through time",
@@ -203,13 +210,6 @@
    "copyright": "St. Bartholomew's Cathedral in Frankfurt, Germany (© AlxeyPnferov/Getty Images)",
    "urlbase": "/th?id=OHR.FrankfurtHalloween_EN-US0115213682",
    "link": "https://www.bing.com/search?q=Halloween&form=hpcapt&filters=HpDate%3a%2220261031_0700%22"
-  },
-  {
-   "date": "2026-10-30",
-   "title": "Time to fly high",
-   "copyright": "Sandhill cranes, Bosque del Apache National Wildlife Refuge, New Mexico, USA (© Terry St.Louis/Getty Images)",
-   "urlbase": "/th?id=OHR.AutumnCranes_EN-US9795571462",
-   "link": "https://www.bing.com/search?q=Sandhill+Cranes&form=hpcapt&filters=HpDate%3a%2220261030_0700%22"
   }
  ]
 }
