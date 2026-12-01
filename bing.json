@@ -1,6 +1,13 @@
 {
- "updated": "2026-11-30T09:53:38.666Z",
+ "updated": "2026-12-01T11:36:54.035Z",
  "images": [
+  {
+   "date": "2026-12-01",
+   "title": "Home of the emperors",
+   "copyright": "Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)",
+   "urlbase": "/th?id=OHR.EmperorAntarctica_EN-US6872270978",
+   "link": "https://www.bing.com/search?q=Antarctica+Day&form=hpcapt&filters=HpDate%3a%2220261201_0800%22"
+  },
   {
    "date": "2026-11-30",
    "title": "Skye's sliding landscape",
@@ -203,13 +210,6 @@
    "copyright": "Polar bear and cubs by Hudson Bay, Manitoba, Canada (© Danita Delimont/Adobe Stock)",
    "urlbase": "/th?id=OHR.HudsonBear_EN-US0297833232",
    "link": "https://www.bing.com/search?q=Polar+Bear+Week&form=hpcapt&filters=HpDate%3a%2220261102_0800%22"
-  },
-  {
-   "date": "2026-11-01",
-   "title": "Crafting continuity",
-   "copyright": "Handmade baskets, Santa Fe, New Mexico (© Patrick Lane/Getty Images)",
-   "urlbase": "/th?id=OHR.NativeBaskets_EN-US0205712064",
-   "link": "https://www.bing.com/search?q=Native+American+Heritage+Month&form=hpcapt&filters=HpDate%3a%2220261101_0700%22"
   }
  ]
 }
