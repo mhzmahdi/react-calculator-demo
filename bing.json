@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-01T11:36:54.035Z",
+ "updated": "2026-12-02T09:23:00.166Z",
  "images": [
+  {
+   "date": "2026-12-02",
+   "title": "Dawn over Valletta",
+   "copyright": "The historic city of Valletta, Malta (© RudyBalasko/Getty Images)",
+   "urlbase": "/th?id=OHR.ValettaSunrise_EN-US6993641480",
+   "link": "https://www.bing.com/search?q=valletta+malta&form=hpcapt&filters=HpDate%3a%2220261202_0800%22"
+  },
   {
    "date": "2026-12-01",
    "title": "Home of the emperors",
@@ -203,13 +210,6 @@
    "copyright": "Lake Braies, Fanes‑Sennes‑Braies Nature Park, Dolomites, Italy (© leonid_tit/Getty Images)",
    "urlbase": "/th?id=OHR.AlpineBraies_EN-US6636326357",
    "link": "https://www.bing.com/search?q=Lake+Braies+Dolomites&form=hpcapt&filters=HpDate%3a%2220261103_0800%22"
-  },
-  {
-   "date": "2026-11-02",
-   "title": "A future written in ice",
-   "copyright": "Polar bear and cubs by Hudson Bay, Manitoba, Canada (© Danita Delimont/Adobe Stock)",
-   "urlbase": "/th?id=OHR.HudsonBear_EN-US0297833232",
-   "link": "https://www.bing.com/search?q=Polar+Bear+Week&form=hpcapt&filters=HpDate%3a%2220261102_0800%22"
   }
  ]
 }
