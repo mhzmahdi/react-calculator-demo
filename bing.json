@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-05T13:55:41.279Z",
+ "updated": "2026-12-06T11:11:18.923Z",
  "images": [
+  {
+   "date": "2026-12-06",
+   "title": "Storybook panorama",
+   "copyright": "Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)",
+   "urlbase": "/th?id=OHR.BlueDanube_EN-US7561156212",
+   "link": "https://www.bing.com/search?q=fishermans+bastion&form=hpcapt&filters=HpDate%3a%2220261206_0800%22"
+  },
   {
    "date": "2026-12-05",
    "title": "Life along the water's edge",
@@ -203,13 +210,6 @@
    "copyright": "A bison in the grasslands of Theodore Roosevelt National Park, North Dakota (© Tandem Stock/Adobe Stock)",
    "urlbase": "/th?id=OHR.DakotaBison_EN-US0710175615",
    "link": "https://www.bing.com/search?q=National+Bison+Day&form=hpcapt&filters=HpDate%3a%2220261107_0800%22"
-  },
-  {
-   "date": "2026-11-06",
-   "title": "A green tunnel through Maui",
-   "copyright": "Bamboo forest, Pīpīwai Trail, Haleakalā National Park, Maui, Hawaii (© MNStudio/Getty Images)",
-   "urlbase": "/th?id=OHR.PipiwaiTrail_EN-US0631882545",
-   "link": "https://www.bing.com/search?q=Haleakala+National+Park&form=hpcapt&filters=HpDate%3a%2220261106_0800%22"
   }
  ]
 }
