@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-06T11:11:18.923Z",
+ "updated": "2026-12-07T09:52:40.396Z",
  "images": [
+  {
+   "date": "2026-12-07",
+   "title": "A day of infamy",
+   "copyright": "American flag flying over the USS Arizona memorial, Pearl Harbor, Hawaii (© Michael Warwick/Shutterstock)",
+   "urlbase": "/th?id=OHR.PearlHarborFlag_EN-US7679981157",
+   "link": "https://www.bing.com/search?q=Pearl+Harbor+Day&form=hpcapt&filters=HpDate%3a%2220261207_0800%22"
+  },
   {
    "date": "2026-12-06",
    "title": "Storybook panorama",
@@ -203,13 +210,6 @@
    "copyright": "Lanterns for Diwali, Mumbai, Maharashtra, India (© Dinodia Photo/Getty Images)",
    "urlbase": "/th?id=OHR.DiwaliLamps_EN-US0788074051",
    "link": "https://www.bing.com/search?q=Diwali&form=hpcapt&filters=HpDate%3a%2220261108_0800%22"
-  },
-  {
-   "date": "2026-11-07",
-   "title": "The giant that came back",
-   "copyright": "A bison in the grasslands of Theodore Roosevelt National Park, North Dakota (© Tandem Stock/Adobe Stock)",
-   "urlbase": "/th?id=OHR.DakotaBison_EN-US0710175615",
-   "link": "https://www.bing.com/search?q=National+Bison+Day&form=hpcapt&filters=HpDate%3a%2220261107_0800%22"
   }
  ]
 }
