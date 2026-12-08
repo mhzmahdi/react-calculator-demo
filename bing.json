@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-07T09:52:40.396Z",
+ "updated": "2026-12-08T08:32:12.300Z",
  "images": [
+  {
+   "date": "2026-12-08",
+   "title": "Dance of the Northern Lights",
+   "copyright": "Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)",
+   "urlbase": "/th?id=OHR.LaplandTree_EN-US7910101091",
+   "link": "https://www.bing.com/search?q=Lapland+Finland&form=hpcapt&filters=HpDate%3a%2220261208_0800%22"
+  },
   {
    "date": "2026-12-07",
    "title": "A day of infamy",
@@ -203,13 +210,6 @@
    "copyright": "Historic district of Triana, Seville, Spain (© Andrzej Rostek/Getty Images)",
    "urlbase": "/th?id=OHR.TrianaSpain_EN-US0872031458",
    "link": "https://www.bing.com/search?q=Seville+Spain&form=hpcapt&filters=HpDate%3a%2220261109_0800%22"
-  },
-  {
-   "date": "2026-11-08",
-   "title": "A celebration that shines",
-   "copyright": "Lanterns for Diwali, Mumbai, Maharashtra, India (© Dinodia Photo/Getty Images)",
-   "urlbase": "/th?id=OHR.DiwaliLamps_EN-US0788074051",
-   "link": "https://www.bing.com/search?q=Diwali&form=hpcapt&filters=HpDate%3a%2220261108_0800%22"
   }
  ]
 }
