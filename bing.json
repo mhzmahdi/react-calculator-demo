@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-09T18:59:29.155Z",
+ "updated": "2026-12-10T08:06:49.165Z",
  "images": [
+  {
+   "date": "2026-12-10",
+   "title": "Breath of the wild",
+   "copyright": "Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)",
+   "urlbase": "/th?id=OHR.CheshireDeer_EN-US3821670690",
+   "link": "https://www.bing.com/search?q=fallow+deer&form=hpcapt&filters=HpDate%3a%2220261210_0800%22"
+  },
   {
    "date": "2026-12-09",
    "title": "The golden glow of history",
@@ -203,13 +210,6 @@
    "copyright": "American flags in a public park in upstate New York (© Matt Champlin/Getty Images)",
    "urlbase": "/th?id=OHR.SunsetFlags_EN-US1046151448",
    "link": "https://www.bing.com/search?q=Veterans+Day&form=hpcapt&filters=HpDate%3a%2220261111_0800%22"
-  },
-  {
-   "date": "2026-11-10",
-   "title": "Licensed to chill",
-   "copyright": "Aerial view of Rose Island, The Bahamas (© Abstract Aerial Art/Getty Images)",
-   "urlbase": "/th?id=OHR.RoseIsland_EN-US0952497192",
-   "link": "https://www.bing.com/search?q=Rose+Island+Bahamas&form=hpcapt&filters=HpDate%3a%2220261110_0800%22"
   }
  ]
 }
