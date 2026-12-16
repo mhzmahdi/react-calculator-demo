@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-15T15:52:08.979Z",
+ "updated": "2026-12-16T18:19:30.225Z",
  "images": [
+  {
+   "date": "2026-12-16",
+   "title": "Snow and alpenglow",
+   "copyright": "Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)",
+   "urlbase": "/th?id=OHR.Pokljuka_EN-US7749486814",
+   "link": "https://www.bing.com/search?q=Pokljuka&form=hpcapt&filters=HpDate%3a%2220261216_0800%22"
+  },
   {
    "date": "2026-12-15",
    "title": "Aglow in the Black Forest",
@@ -203,13 +210,6 @@
    "copyright": "Trail of the Cedars, Glacier National Park, Montana (© DBushue Photography/Getty Images)",
    "urlbase": "/th?id=OHR.TrailCedars_EN-US2240500417",
    "link": "https://www.bing.com/search?q=Take+a+Hike+Day&form=hpcapt&filters=HpDate%3a%2220261117_0800%22"
-  },
-  {
-   "date": "2026-11-16",
-   "title": "Built to last",
-   "copyright": "Gila Cliff Dwellings National Monument, New Mexico (© Chiara Salvadori/Getty Images)",
-   "urlbase": "/th?id=OHR.GilaCliff_EN-US2139490645",
-   "link": "https://www.bing.com/search?q=Gila+Cliff+Dwellings+National+Monument&form=hpcapt&filters=HpDate%3a%2220261116_0800%22"
   }
  ]
 }
