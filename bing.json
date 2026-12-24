@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-23T10:48:36.386Z",
+ "updated": "2026-12-24T09:39:14.470Z",
  "images": [
+  {
+   "date": "2026-12-24",
+   "title": "'Twas the night before Christmas",
+   "copyright": "Snow globes at a Christmas market in Salzburg, Austria (© George Pachantouris/Getty Images)",
+   "urlbase": "/th?id=OHR.SantaStockings_EN-US6378140542",
+   "link": "https://www.bing.com/search?q=Christmas+Eve&form=hpcapt&filters=HpDate%3a%2220261224_0800%22"
+  },
   {
    "date": "2026-12-23",
    "title": "Wrapped in lights",
@@ -203,13 +210,6 @@
    "copyright": "Sunset Point, Bryce Canyon National Park, Utah (© Colin D. Young/Alamy)",
    "urlbase": "/th?id=OHR.SunsetPoint_EN-US0827880440",
    "link": "https://www.bing.com/search?q=Bryce+Canyon+National+Park&form=hpcapt&filters=HpDate%3a%2220261125_0800%22"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "Autumnal camouflage",
-   "copyright": "Red squirrel in Cairngorms National Park, Highlands, Scotland (© Scotland: The Big Picture/Minden Pictures)",
-   "urlbase": "/th?id=OHR.CairngormsSquirrel_EN-US7053432564",
-   "link": "https://www.bing.com/search?q=Eurasian+red+squirrel&form=hpcapt&filters=HpDate%3a%2220261124_0800%22"
   }
  ]
 }
