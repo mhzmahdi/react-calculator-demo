@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-25T08:43:03.699Z",
+ "updated": "2026-12-26T14:40:54.109Z",
  "images": [
+  {
+   "date": "2026-12-26",
+   "title": "A breath of fresh air",
+   "copyright": "Peak District National Park, Derbyshire, England (© Pete Rowbottom/Getty Images)",
+   "urlbase": "/th?id=OHR.DerbyshireSnow_EN-US7703222038",
+   "link": "https://www.bing.com/search?q=Boxing+Day&form=hpcapt&filters=HpDate%3a%2220261226_0800%22"
+  },
   {
    "date": "2026-12-25",
    "title": "Happy holidays!",
@@ -203,13 +210,6 @@
    "copyright": "Butte at sunset, Face Canyon, Lake Powell, Utah (© Jeff Foott/Minden)",
    "urlbase": "/th?id=OHR.FaceCanyon_EN-US6254374163",
    "link": "https://www.bing.com/search?q=Lake+Powell&form=hpcapt&filters=HpDate%3a%2220261127_0800%22"
-  },
-  {
-   "date": "2026-11-26",
-   "title": "Turkey twins",
-   "copyright": "Two wild tom turkeys (© davidsdodd/Getty Images)",
-   "urlbase": "/th?id=OHR.WildTom_EN-US1069249609",
-   "link": "https://www.bing.com/search?q=Thanksgiving&form=hpcapt&filters=HpDate%3a%2220261126_0800%22"
   }
  ]
 }
