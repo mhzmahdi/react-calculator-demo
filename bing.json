@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-28T13:49:25.179Z",
+ "updated": "2026-12-29T13:13:05.944Z",
  "images": [
+  {
+   "date": "2026-12-29",
+   "title": "A taste of the Chocolate Hills",
+   "copyright": "Chocolate Hills in Bohol, Philippines (© Maciej Rutkowski/Getty Images)",
+   "urlbase": "/th?id=OHR.BoholHills_EN-US7945485029",
+   "link": "https://www.bing.com/search?q=Chocolate+Hills%2c+Bohol%2c+Philippines&form=hpcapt&filters=HpDate%3a%2220261229_0800%22"
+  },
   {
    "date": "2026-12-28",
    "title": "Carved in sandstone",
@@ -203,13 +210,6 @@
    "copyright": "The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)",
    "urlbase": "/th?id=OHR.QuiraingSkye_EN-US6751305839",
    "link": "https://www.bing.com/search?q=St+Andrew%27s+Day&form=hpcapt&filters=HpDate%3a%2220261130_0800%22"
-  },
-  {
-   "date": "2026-11-29",
-   "title": "Skimming the sea",
-   "copyright": "Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)",
-   "urlbase": "/th?id=OHR.SommaroyBridge_EN-US6643887924",
-   "link": "https://www.bing.com/search?q=Sommar%C3%B8y+Norway&form=hpcapt&filters=HpDate%3a%2220261129_0800%22"
   }
  ]
 }
