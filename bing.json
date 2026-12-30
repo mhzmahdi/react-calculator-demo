@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-29T13:13:05.944Z",
+ "updated": "2026-12-30T08:49:26.617Z",
  "images": [
+  {
+   "date": "2026-12-30",
+   "title": "A fortress in the sky",
+   "copyright": "Rocca Calascio castle, Abruzzo, Italy (© Robert Harding/Adobe Stock)",
+   "urlbase": "/th?id=OHR.CastleCalascio_EN-US8069987053",
+   "link": "https://www.bing.com/search?q=Rocca+Calascio+castle%2c+L%27Aquila%2c+Abruzzo&form=hpcapt&filters=HpDate%3a%2220261230_0800%22"
+  },
   {
    "date": "2026-12-29",
    "title": "A taste of the Chocolate Hills",
@@ -203,13 +210,6 @@
    "copyright": "Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)",
    "urlbase": "/th?id=OHR.EmperorAntarctica_EN-US6872270978",
    "link": "https://www.bing.com/search?q=Antarctica+Day&form=hpcapt&filters=HpDate%3a%2220261201_0800%22"
-  },
-  {
-   "date": "2026-11-30",
-   "title": "Skye's sliding landscape",
-   "copyright": "The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)",
-   "urlbase": "/th?id=OHR.QuiraingSkye_EN-US6751305839",
-   "link": "https://www.bing.com/search?q=St+Andrew%27s+Day&form=hpcapt&filters=HpDate%3a%2220261130_0800%22"
   }
  ]
 }
