@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-30T08:49:26.617Z",
+ "updated": "2026-12-31T10:23:08.773Z",
  "images": [
+  {
+   "date": "2026-12-31",
+   "title": "Goodbye 2026!",
+   "copyright": "Big Ben at midnight on New Year's Eve, London, England (© oversnap/Getty Images)",
+   "urlbase": "/th?id=OHR.LondonNYE_EN-US8154555850",
+   "link": "https://www.bing.com/search?q=New+Year%27s+Eve&form=hpcapt&filters=HpDate%3a%2220261231_0800%22"
+  },
   {
    "date": "2026-12-30",
    "title": "A fortress in the sky",
@@ -203,13 +210,6 @@
    "copyright": "The historic city of Valletta, Malta (© RudyBalasko/Getty Images)",
    "urlbase": "/th?id=OHR.ValettaSunrise_EN-US6993641480",
    "link": "https://www.bing.com/search?q=valletta+malta&form=hpcapt&filters=HpDate%3a%2220261202_0800%22"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "Home of the emperors",
-   "copyright": "Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)",
-   "urlbase": "/th?id=OHR.EmperorAntarctica_EN-US6872270978",
-   "link": "https://www.bing.com/search?q=Antarctica+Day&form=hpcapt&filters=HpDate%3a%2220261201_0800%22"
   }
  ]
 }
