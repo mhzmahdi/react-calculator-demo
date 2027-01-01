@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-31T10:23:08.773Z",
+ "updated": "2027-01-01T12:51:56.982Z",
  "images": [
+  {
+   "date": "2027-01-01",
+   "title": "New Year naps",
+   "copyright": "Lions resting in a tree, Serengeti National Park, Tanzania (© Photoservice/Getty Images Plus)",
+   "urlbase": "/th?id=OHR.TreeLions_EN-US3182095366",
+   "link": "https://www.bing.com/search?q=New+Year%27s+Day&form=hpcapt&filters=HpDate%3a%2220270101_0800%22"
+  },
   {
    "date": "2026-12-31",
    "title": "Goodbye 2026!",
@@ -203,13 +210,6 @@
    "copyright": "Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)",
    "urlbase": "/th?id=OHR.FicasBenghalensis_EN-US7128870149",
    "link": "https://www.bing.com/search?q=Ranthambore+National+Park&form=hpcapt&filters=HpDate%3a%2220261203_0800%22"
-  },
-  {
-   "date": "2026-12-02",
-   "title": "Dawn over Valletta",
-   "copyright": "The historic city of Valletta, Malta (© RudyBalasko/Getty Images)",
-   "urlbase": "/th?id=OHR.ValettaSunrise_EN-US6993641480",
-   "link": "https://www.bing.com/search?q=valletta+malta&form=hpcapt&filters=HpDate%3a%2220261202_0800%22"
   }
  ]
 }
